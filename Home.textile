@@ -1,0 +1,12 @@
+Welcome to the First-code wiki!
+<Html>
+<Head>
+<Title>
+Flask page
+</Title>
+</Head>
+<body>
+<P> Hello world</p>
+<a href="![-baew4l](https://user-images.githubusercontent.com/101182624/162007344-fbe7bd9c-08cf-4f71-bbff-4d4fccb594b3.jpg)"> image </a>
+</body>
+</html>
